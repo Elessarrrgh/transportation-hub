@@ -16,8 +16,8 @@
             "scheduleJson": "config/show-content/ces/ces-schedule-route-1.json",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=1",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/a01f44e0-8077-4937-b593-4963770c6878/CES26-flyer-route-1.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b186af1268b026a9a768a/1765480554706/CES26_Shuttle22x28_Route1.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/fa642da6-b101-4945-9b6d-251a21d52285/ces27-route1-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c6c4a0367525f3028c345/1797024842716/CES27_Shuttle22x28_Route1.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/e0a62e39-b255-4498-949d-138b6c9f7290/ces-route-1-side-sign-preview.png?content-type=image%2Fpng",
@@ -40,8 +40,8 @@
             "scheduleJson": "config/show-content/ces/ces-schedule-route-2.json",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=2",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/655254e4-a07d-4c4d-aeba-71b8e605e119/CES26-flyer-route-2.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b187df1268b026a9a7c56/1765480573269/CES26_Shuttle22x28_Route2.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/c72678c0-f019-4291-86db-df8d92dc19a8/ces27-route2-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70785c4714369d653966/1797025912970/CES27_Shuttle22x28_Route2.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/d7b6e9c3-8bb8-4c14-8b41-bcfce16edcbe/ces-route-2-side-sign-preview.png?content-type=image%2Fpng",
@@ -64,8 +64,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=3",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/78e4cfba-015c-454a-8256-8c4c7ea801bb/CES26-flyer-route-3.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b189cf6cfaf06f490cef0/1765480604329/CES26_Shuttle22x28_Route3.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/860de5bc-87d8-4614-b3ba-88351e28535f/ces27-route3-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70bdd893cd3ab19d394f/1797025981948/CES27_Shuttle22x28_Route3.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/8c9798c0-877d-4621-9393-4c91d2a0d74a/ces-route-3-side-sign-preview.png?content-type=image%2Fpng",
@@ -98,8 +98,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=4",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/7b0bdf4c-de44-4e55-b258-1ed6bc5acc4c/CES26-flyer-route-4.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b18ba7ccfb1335912dd57/1765480635002/CES26_Shuttle22x28_Route4.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/4b30f71a-fb19-4729-a86c-7b320ec7e909/ces27-route4-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70ca7a4cc658345ece9c/1797025994348/CES27_Shuttle22x28_Route4.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/d122cad3-2f59-4b91-948f-cb7288e89c0e/ces-route-4-side-sign-preview.png?content-type=image%2Fpng",
@@ -122,8 +122,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=5",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/977457c9-f773-4cef-b9c1-2ef2bb30c16a/CES26-flyer-route-5.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b18d1dd9cc601f49f4eef/1765480657748/CES26_Shuttle22x28_Route5.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/74acf54c-705c-42ae-bd82-9194a4271ad4/ces27-route5-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70d75d076411e4f6f1f4/1797026007299/CES27_Shuttle22x28_Route5.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/42426a70-3404-4b35-9fb2-9f2406829057/route-5-side-sign-preview.png?content-type=image%2Fpng",
@@ -146,8 +146,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=6",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/fe219f91-4469-4f4a-9004-71677547dcbf/CES26-flyer-route-6.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b18ebac430e56bee29dee/1765480683166/CES26_Shuttle22x28_Route6.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/74e9b050-36bd-4abf-b794-285ac8812436/ces27-route6-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70e2424f845d31a10103/1797026018445/CES27_Shuttle22x28_Route6.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/d0712a6a-945d-46e0-bf14-a08c9d4edaca/ces-route-6-side-sign-preview.png?content-type=image%2Fpng",
@@ -180,8 +180,8 @@
             "scheduleJson": "config/show-content/ces/ces-schedule-route-7.json", 
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=7",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/7125a72f-7711-4ee3-a6b4-7eda28dfa6c6/CES26-flyer-route-7.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b190a8a56890bfb8de24b/1765480714753/CES26_Shuttle22x28_Route7.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/c5546abb-8080-4b53-be34-ec70420ad7ce/ces27-route7-fllyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70ef81e0996c696313d5/1797026031166/CES27_Shuttle22x28_Route7.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26a63671-75f9-40bb-a66c-5412750b877c/ces-route-7-side-sign-preview.png?content-type=image%2Fpng",
@@ -204,8 +204,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbx6TGLns1CCrR7ezf0zvEI0FKbUX3HMGvWY2mh6eeSu2AI0pRhEMxO5Pvm9GLsm6dZ-/exec?route=8",
             "flyer": {
-                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/528704ce-394d-43f8-a76f-ca314b3faa55/CES26-flyer-route-8.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/693b1924f6cfaf06f490f6b3/1765480740413/CES26_Shuttle22x28_Route8.pdf"
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/0c42888f-6e6b-4144-a5ad-e93db861144d/ces27-route8-flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b1c70f95c4714369d654411/1797026041735/CES27_Shuttle22x28_Route8.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/6abf1386-9e4f-4a4d-bba1-833c2e1b83f0/ces-route-8-side-sign-preview.png?content-type=image%2Fpng",
