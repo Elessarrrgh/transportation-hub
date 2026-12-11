@@ -1,7 +1,7 @@
 {
   "days": [
     {
-      "label": "Monday, 1/5",
+      "label": "Tuesday, 1/5",
       "inboundSubtitle": "Hotels to Conv. Centers",
       "inboundStart": "8:00 AM",
       "inboundEnd": "1:00 PM",
@@ -11,7 +11,7 @@
       "intermission": null
     },
     {
-      "label": "Tuesday, 1/6 - Thursday, 1/8",
+      "label": "Wednesday, 1/6 - Friday, 1/8",
       "inboundSubtitle": "Hotels to Conv. Centers",
       "inboundStart": "7:30 AM",
       "inboundEnd": "10:30 AM",
@@ -21,7 +21,7 @@
       "intermission": "SERVICE INTERMISSION"
     },
     {
-      "label": "Friday, 1/9",
+      "label": "Saturday, 1/9",
       "inboundSubtitle": "Hotels to Conv. Centers",
       "inboundStart": "7:30 AM",
       "inboundEnd": "10:30 AM",
