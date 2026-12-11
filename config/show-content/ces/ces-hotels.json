@@ -98,12 +98,12 @@
     "directionsText": "The Golden Nugget (~2 mins.)"
   },
 
-  "the-d-las-vegas": {
-    "name": "The D Las Vegas",
-    "address": "301 Fremont St.",
-    "phone": "702-388-2400",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3220.8849740237956!2d-115.14557482282831!3d36.169353603003806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c39fc6501ef9%3A0x93af46843e753f2e!2sThe%20D%20Casino%20%26%20Hotel!5e0!3m2!1sen!2sus!4v1765462213450!5m2!1sen!2sus",
-    "directionsText": "The Golden Nugget (~3 mins.)"
+  "fremont-hotel": {
+    "name": "Fremont Hotel",
+    "address": "200 Fremont St.",
+    "phone": "702-385-3232",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5439.337185005424!2d-115.14326469999997!3d36.170795399999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c3a03b613215%3A0x662bf1c026ddce62!2sFremont%20Hotel%20%26%20Casino!5e1!3m2!1sen!2sus!4v1797021163923!5m2!1sen!2sus",
+    "directionsText": "The Golden Nugget (~1 min.)"
   },
 
   "the-plaza": {
