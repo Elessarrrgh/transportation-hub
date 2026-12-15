@@ -1,7 +1,7 @@
 {
   "days": [
     {
-      "label": "Saturday, 1/10",
+      "label": "Saturday, 1/9",
       "inboundSubtitle": "Hotels to Javits Center",
       "inboundStart": "7:00 AM; 8:00 AM; 9:00 AM",
       "inboundEnd": "",
@@ -11,7 +11,7 @@
       "intermission": null
     },
     {
-      "label": "Sunday, 1/11 - Monday, 1/12",
+      "label": "Sunday, 1/10 - Monday, 1/11",
       "inboundSubtitle": "Hotels to Javits Center",
       "inboundStart": "7:00 AM; 8:00 AM; 9:00 AM",
       "inboundEnd": "",
@@ -21,7 +21,7 @@
       "intermission": "SERVICE INTERMISSION"
     },
     {
-      "label": "Tuesday, 1/13",
+      "label": "Tuesday, 1/12",
       "inboundSubtitle": "Hotels to Javits Center",
       "inboundStart": "7:00 AM; 8:00 AM; 9:00 AM",
       "inboundEnd": "",
