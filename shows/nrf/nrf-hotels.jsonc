@@ -16,6 +16,13 @@
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.37358813466!2d-73.99530218714817!3d40.75380723493396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2592589dad0d1%3A0x621aae46fae3fb16!2sDoubleTree%20by%20Hilton%20New%20York%20Times%20Square%20South!5e0!3m2!1sen!2sus!4v1766067044564!5m2!1sen!2sus",
     "directionsText": "Crowne Plaza HY36 (~2 mins.)"
   },
+  "embassy-suites-manh-tsq": {
+    "name": "Embassy Suites<br>Manhattan Times Square",
+    "address": "60 W 37th St.",
+    "phone": "212-912-0111",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9610.561320234214!2d-73.9858836!3d40.751331799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259aa32ad7caf%3A0xf5c9fa79aa33cfe5!2sEmbassy%20Suites%20by%20Hilton%20New%20York%20Manhattan%20Times%20Square!5e1!3m2!1sen!2sus!4v1797357921650!5m2!1sen!2sus",
+    "directionsText": "Crowne Plaza HY36 (~11 mins.)"
+  },
   "even-hotel-tsq-south": {
     "name": "EVEN Hotel<br>Times Square South",
     "address": "321 W 35th St.",
@@ -111,41 +118,27 @@
 
 // ===== ROUTE 2 HOTELS =====
 
-  // STOP #1 — Park Central
-  "park-central": {
-    "name": "Park Central Hotel",
-    "address": "870 7th Ave.",
-    "phone": "212-247-8000",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.8829166043997!2d-73.98353108714797!3d40.76459983427268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f82090418d%3A0xf1490df928fde01d!2sPark%20Central%20Hotel%20New%20York!5e0!3m2!1sen!2sus!4v1766076620375!5m2!1sen!2sus",
-    "directionsText": "Park Central Hotel (<1 min.)"
+  // STOP #1 — Le Méridien Central Park
+  "le-meridien-central-park": {
+    "name": "Le Méridien<br>Central Park",
+    "address": "120 W 57th St.",
+    "phone": "212-830-8000",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.883756586878!2d-73.98337556923198!3d40.76458136039552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25910b9b33681%3A0x9fd03c7c26a630d!2sLe%20M%C3%A9ridien%20New%20York%2C%20Central%20Park!5e0!3m2!1sen!2sus!4v1766076849783!5m2!1sen!2sus",
+    "directionsText": "Le Méridien Central Park (<1 min.)"
   },
   "jw-marriott-essex-house": {
     "name": "JW Marriott<br>Essex House",
     "address": "160 Central Park South",
     "phone": "212-247-0300",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.806327874509!2d-73.9811476871481!3d40.76628423416925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f721b356b5%3A0x34d7083a9a73db81!2sJW%20Marriott%20Essex%20House%20New%20York!5e0!3m2!1sen!2sus!4v1766076728799!5m2!1sen!2sus",
-    "directionsText": "Park Central Hotel (~4 mins.)"
-  },
-  "le-meridien-central-park": {
-    "name": "Le Méridien<br>Central Park",
-    "address": "120 W 57th St.",
-    "phone": "212-830-8000",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.883756586878!2d-73.98337556923198!3d40.76458136039552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25910b9b33681%3A0x9fd03c7c26a630d!2sLe%20M%C3%A9ridien%20New%20York%2C%20Central%20Park!5e0!3m2!1sen!2sus!4v1766076849783!5m2!1sen!2sus",
-    "directionsText": "Park Central Hotel (~5 mins.)"
-  },
-  "luxury-collection-hotel-midtown": {
-    "name": "The Luxury Collection Hotel Midtown",
-    "address": "151 W 54th St.",
-    "phone": "917-590-5400",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.8833897100412!2d-73.98338629815082!3d40.76458942918088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598a3fc8ba47%3A0x7b07bf6ebd959ceb!2sThe%20Luxury%20Collection%20Hotel%20Manhattan%20Midtown!5e0!3m2!1sen!2sus!4v1766077502604!5m2!1sen!2sus",
-    "directionsText": "Park Central Hotel (~3 mins.)"
+    "directionsText": "Le Méridien Central Park (~x min.)"
   },
   "thompson-central-park": {
     "name": "Thompson<br>Central Park",
     "address": "119 W 56th St.",
     "phone": "212-245-5000",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.9028909013537!2d-73.98110078714795!3d40.76416053429944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258f9e15bf1c1%3A0x14ba1ab4038566b!2sThompson%20Central%20Park%20New%20York%2C%20by%20Hyatt!5e0!3m2!1sen!2sus!4v1766077589263!5m2!1sen!2sus",
-    "directionsText": "Park Central Hotel (~3 mins.)"
+    "directionsText": "Le Méridien Central Park (~x min.)"
   },
   
 
@@ -167,6 +160,13 @@
     "phone": "212-315-0100",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.960475718713!2d-73.98638408714805!3d40.76289403437696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2595cb290326f%3A0xbaaf971ff1b9ef43!2sM%20Social%20Hotel%20New%20York%20Times%20Square!5e0!3m2!1sen!2sus!4v1766078055876!5m2!1sen!2sus",
     "directionsText": "7th Ave. & 52nd St. (~2 mins.)"
+  },
+  "crowne-plaza-manh-tsq": {
+    "name": "Crowne Plaza<br>Manhattan Times Square",
+    "address": "790 7th Ave.",
+    "phone": "212-581-3300",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4804.5040752616405!2d-73.98555592285683!3d40.76207643454562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259912d9971ed%3A0xb5efaa80171c9313!2sCrowne%20Plaza%20Manhattan%20Times%20Square%20by%20IHG!5e1!3m2!1sen!2sus!4v1797358064505!5m2!1sen!2sus",
+    "directionsText": "7th Ave. & 52nd St. (~1 min.)"
   },
   "sheraton-tsq": {
     "name": "Sheraton NY<br>Times Square",
@@ -215,12 +215,12 @@
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2038765598622!2d-73.98665371606702!3d40.75754040435484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258567367bf3f%3A0x94b2c1c08294f791!2sHyatt%20Regency%20Times%20Square!5e0!3m2!1sen!2sus!4v1766078751872!5m2!1sen!2sus",
     "directionsText": "New York Marriott Marquis (~3 mins.)"
   },
-  "kimpton-theta-tsq": {
-    "name": "Kimpton Theta<br>Times Square",
-    "address": "790 8th Ave.",
-    "phone": "212-581-7000",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.0296301093!2d-73.98905968714817!3d40.76137303447024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a28181b417%3A0x726c1c58d1da39df!2sKimpton%20Theta%20New%20York%20-%20Times%20Square!5e0!3m2!1sen!2sus!4v1766078876161!5m2!1sen!2sus",
-    "directionsText": "New York Marriott Marquis (~6 mins.)"
+  "kimpton-era-midtown": {
+    "name": "Kimpton Era<br>Midtown",
+    "address": "32 W 48th St.",
+    "phone": "855-546-7866",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4804.8144147759385!2d-73.9824156228569!3d40.75778293480886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259578dcf6063%3A0xc8bc3822c7d69d62!2sKimpton%20Era%20Midtown%20New%20York!5e1!3m2!1sen!2sus!4v1797358172364!5m2!1sen!2sus",
+    "directionsText": "New York Marriott Marquis (~9 mins.)"
   },
   "millennium-hotel-broadway-tsq": {
     "name": "Millennium Broadway<br>Times Square",
@@ -236,6 +236,20 @@
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.099150631002!2d-73.98696788714821!3d40.75984393456388!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855dd37a0ef%3A0x2fd76db4d5d8c82f!2sRenaissance%20New%20York%20Times%20Square%20Hotel!5e0!3m2!1sen!2sus!4v1766079046405!5m2!1sen!2sus",
     "directionsText": "New York Marriott Marquis (~3 mins.)"
   },
+  "row-nyc": {
+    "name": "Row NYC",
+    "address": "700 8th Ave.",
+    "phone": "212-869-3600",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9609.48859420398!2d-73.99102222285657!3d40.75875303474958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258547b204851%3A0x21317bbb4c16f960!2sROW%20NYC!5e1!3m2!1sen!2sus!4v1797358235309!5m2!1sen!2sus",
+    "directionsText": "New York Marriott Marquis (~3 mins.)"
+  },
+  "sofitel-nyc": {
+    "name": "Sofitel NY",
+    "address": "45 W 44th St, New York, NY 10036",
+    "phone": "212-354-8844",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4804.96461996352!2d-73.98441712285685!3d40.755704734937055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258ffef659ae5%3A0x77d67bbf3fe1e315!2sSofitel%20New%20York!5e1!3m2!1sen!2sus!4v1797358285524!5m2!1sen!2sus",
+    "directionsText": "New York Marriott Marquis (~8 mins.)"
+  },
   "tempo-tsq": {
     "name": "Tempo<br>Times Square",
     "address": "1568 Broadway",
@@ -250,12 +264,12 @@
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1919595139207!2d-73.98634258714819!3d40.75780253468907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2585583622009%3A0x8cef2f636197ba18!2sThe%20Muse%20New%20York!5e0!3m2!1sen!2sus!4v1766079258213!5m2!1sen!2sus",
     "directionsText": "New York Marriott Marquis (~3 mins.)"
   },
-  "w-new-york-tsq": {
-    "name": "W New York<br>Times Square",
-    "address": "1567 Broadway",
-    "phone": "212-930-7400",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.123623924798!2d-73.98816758714801!3d40.759305634597006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855cbd95a7d%3A0x8521f490bd967c27!2sW%20New%20York%20-%20Times%20Square!5e0!3m2!1sen!2sus!4v1766079349227!5m2!1sen!2sus",
-    "directionsText": "New York Marriott Marquis (~2 mins.)"
+  "voco-tsq-broadway": {
+    "name": "voco<br>Times Square Broadway",
+    "address": "170 W 48th St.",
+    "phone": "646-476-7500",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4804.689602769859!2d-73.98642492285644!3d40.7595097347046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25978e3cc4eed%3A0xd1a04e340e60499a!2svoco%20Times%20Square%20-%20Broadway%20by%20IHG!5e1!3m2!1sen!2sus!4v1797361208522!5m2!1sen!2sus",
+    "directionsText": "New York Marriott Marquis (~4 mins.)"
   },
   
 
@@ -318,13 +332,6 @@
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.3171458631014!2d-73.99061108714815!3d40.75504883485786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2596a8178e831%3A0x92561ec0e2585e03!2sMargaritaville%20Resort%20Times%20Square!5e0!3m2!1sen!2sus!4v1766088678193!5m2!1sen!2sus",
     "directionsText": "Four Points Midtown Times Square (~5 mins.)"
   },
-  "pestana-cr7-tsq": {
-    "name": "Pestana CR7<br>Times Square",
-    "address": "338 W 39th St.",
-    "phone": "646-998-3890",
-    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2702671501816!2d-73.99577828714823!3d40.756080034794735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25941e0fb9a9b%3A0xa23c8b0fa4240947!2sPestana%20CR7%20Times%20Square!5e0!3m2!1sen!2sus!4v1766088789059!5m2!1sen!2sus",
-    "directionsText": "Four Points Midtown Times Square (~4 mins.)"
-  },
 
   // STOP #2 - Westin NY Times Square
   "westin-tsq": {
@@ -378,6 +385,13 @@
     "phone": "646-952-5980",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.3622975174726!2d-73.99508541606737!3d40.75405560499505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259b30eb63d43%3A0xed4e033f24b090c6!2sFour%20Points%20by%20Sheraton%20Manhattan%20Midtown%20West!5e0!3m2!1sen!2sus!4v1766089528316!5m2!1sen!2sus",
     "directionsText": "Javits Center (~8 mins.)"
+  },
+  "holiday-inn-express-manh-west": {
+    "name": "Holiday Inn Express<br>Manhattan West",
+    "address": "538 W 48th St.",
+    "phone": "212-582-0692",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9608.731194762036!2d-73.99716812285624!3d40.763992134429266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25851d492f971%3A0x57e3958de34dc4f7!2sHoliday%20Inn%20Express%20Manhattan%20Midtown%20West%20by%20IHG!5e1!3m2!1sen!2sus!4v1797361384491!5m2!1sen!2sus",
+    "directionsText": "Javits Center (~17 mins.)"
   },
   "ink-48-hotel": {
     "name": "Ink 48 Hotel",

@@ -3,7 +3,7 @@
         "title": "National Retail Federation",
         "event-map": ""
     },
-    "interactive-map": "https://www.google.com/maps/d/u/1/embed?mid=1pO6lEfNw8tHJ_trEnk4BUl8nOIzbUFU&ehbc=2E312F",
+    "interactive-map": "https://www.google.com/maps/d/u/1/embed?mid=1u4ZNhWiTk3xlAtaCHrrMVyanqvfwPKU&ehbc=2E312F&noprof=1",
     "flight-info": { // Not used since there are three destinations to consider.
         "arrivals-widget": "",
         "departures-widget": "",
@@ -48,14 +48,14 @@
                 "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/69459f595bcd4d7d444b1950/1766170457877/NRF26_SideSign_2.pdf"
             },
             "stops": {
-                "1": { // Park Central Hotel
-                    "stopName": "Park Central Hotel",
-                    "boardingArea": "Front Entrance on 7th Ave.",
+                "1": { // Le Meridien Essex
+                    "stopName": "Le Méridien Central Park",
+                    "boardingArea": "57th St. Entrance",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/7d6f7a5004ea47fba0737a30d033ba38?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
-                        "apple": "https://maps.apple.com/?daddr=870%207th%20Ave.%2C%20New%20York%2C%20NY%2010019",
-                        "google": "https://www.google.com/maps/dir/Current+Location/870%207th%20Ave.%2C%20New%20York%2C%20NY%2010019"
+                        "apple": "https://maps.apple.com/?daddr=120%20W%2057th%20St%2C%20New%20York%2C%20NY%2010019%2C%20United%20States",
+                        "google": "https://www.google.com/maps/dir/Current+Location/120%20W%2057th%20St%2C%20New%20York%2C%20NY%2010019%2C%20United%20States"
                     }
                 }
             }
