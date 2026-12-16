@@ -16,8 +16,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=1",
             "flyer": {
-                "preview": "",
-                "pdf": ""
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf`"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/56f8beb9-4042-4bea-a1f1-fb79fa16d42d/nrf27-rte1.png?content-type=image%2Fpng",
@@ -40,8 +40,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=2",
             "flyer": {
-                "preview": "",
-                "pdf": ""
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/06986c9d-8aa3-4aad-97c9-16c2f0828da8/nrf27-rte2.png?content-type=image%2Fpng",
@@ -64,8 +64,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=3",
             "flyer": {
-                "preview": "",
-                "pdf": ""
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/9f17653a-d615-4ed0-8b14-5f7c988c2716/nrf27-rte3.png?content-type=image%2Fpng",
@@ -98,8 +98,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=4",
             "flyer": {
-                "preview": "",
-                "pdf": ""
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/586f8bb4-02c8-4415-bda3-771edcf1014e/nrf27-rte4.png?content-type=image%2Fpng",
@@ -122,8 +122,8 @@
             "scheduleJson": "",
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=5",
             "flyer": {
-                "preview": "",
-                "pdf": ""
+                "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/31a3cff5-af9c-4751-8d98-d3137c0c0231/nrf27-rte5.png?content-type=image%2Fpng",
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/31a3cff5-af9c-4751-8d98-d3137c0c0231/nrf27-rte5.png?content-type=image%2Fpng",
