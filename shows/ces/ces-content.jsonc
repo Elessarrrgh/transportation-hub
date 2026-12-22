@@ -26,7 +26,7 @@
             "stops": {
                 "1": { // Wynn
                     "stopName": "Wynn",
-                    "boardingArea": "South Gate Tour Bus Area",
+                    "boardingArea": "South Gate Bus Area",
                     "scheduleJson": "",
                     "panorama": "https://momento360.com/e/u/0eff9fdb241541379f78c4856bb7999e?utm_campaign=embed&utm_source=other&heading=-6.26&pitch=4.51&field-of-view=85&size=large&display-plan=true", 
                     "directions" : {
