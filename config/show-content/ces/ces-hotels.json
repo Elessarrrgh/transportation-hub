@@ -7,7 +7,7 @@
     "address": "3131 Las Vegas Blvd.",
     "phone": "702-770-7000",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.660694259658!2d-115.16453322282938!3d36.12612330540443!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c422de2a8695%3A0xb1c13b73cbbb6fed!2sWynn%20Las%20Vegas!5e0!3m2!1sen!2sus!4v1765454200977!5m2!1sen!2sus",
-    "directionsText": "Wynn (<1 min.)"
+    "directionsText": "South Gate Bus Area (<1 min.)"
   },
   
   "encore": {
@@ -15,7 +15,7 @@
     "address": "3121 Las Vegas Blvd.",
     "phone": "702-770-8000",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.524365827085!2d-115.16918490560019!3d36.12944383418358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c2cc6478404b%3A0x99211dfe55920dc6!2sEncore%20Las%20Vegas!5e0!3m2!1sen!2sus!4v1765461601533!5m2!1sen!2sus",
-    "directionsText": "Wynn (~3 min.)"
+    "directionsText": "Wynn (~7 min.)"
   },
 
 
@@ -27,7 +27,7 @@
     "address": "3300 Las Vegas Blvd.",
     "phone": "702-894-7111",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3222.7170531028623!2d-115.17465762282924!3d36.12475050548075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c43aaa9a0bb3%3A0x98b9469bc134713!2sTreasure%20Island%20Las%20Vegas%20-%20TI%20Hotel%20%26%20Casino%2C%20A%20Radisson%20Hotel!5e0!3m2!1sen!2sus!4v1765461638194!5m2!1sen!2sus",
-    "directionsText": "Treasure Island (<1 min.)"
+    "directionsText": "Tour Bus Area (<1 min.)"
   },
   
 
@@ -46,7 +46,7 @@
     "address": "145 E Harmon Ave.",
     "phone": "702-797-6000",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3223.485332487446!2d-115.16932772282978!3d36.10603210651958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c4350d677303%3A0xd4991c46c5cb9337!2sThe%20Signature%20at%20MGM%20Grand!5e0!3m2!1sen!2sus!4v1765461948814!5m2!1sen!2sus",
-    "directionsText": "MGM Grand (~3 mins.)"
+    "directionsText": "Grand Garden Entrance (~3 mins.)"
   },
 
                                 
@@ -55,7 +55,7 @@
     "address": "3790 Las Vegas Blvd.",
     "phone": "702-740-6969",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3223.6451887373423!2d-115.17699742282981!3d36.10213630673571!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c5ccc25c8967%3A0xedac8aad053f7cee!2sNew%20York-New%20York%20Hotel%20%26%20Casino!5e0!3m2!1sen!2sus!4v1765461997810!5m2!1sen!2sus",
-    "directionsText": "New York New York (<1 min.)"
+    "directionsText": "Valet Entrance (<1 min.)"
   },
   
 
@@ -67,7 +67,7 @@
     "address": "3950 Las Vegas Blvd.",
     "phone": "702-632-7777",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3224.0532884018676!2d-115.1774332228301!3d36.092189007287566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c5cffb824261%3A0x97f68a25c5b4ddef!2sMandalay%20Bay!5e0!3m2!1sen!2sus!4v1765462035822!5m2!1sen!2sus",
-    "directionsText": "Mandalay Bay (<1 min.)"
+    "directionsText": "Shark Reef Entrance(<1 min.)"
   },
 
   "w-las-vegas": {
@@ -75,7 +75,7 @@
     "address": "3940 Las Vegas Blvd.",
     "phone": "702-632-7888",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3224.025820325943!2d-115.18022682283012!3d36.09285860725033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c5cf643bc6d7%3A0xf6a346da9dc7b854!2sW%20Las%20Vegas!5e0!3m2!1sen!2sus!4v1765462085282!5m2!1sen!2sus",
-    "directionsText": "Mandalay Bay (~2 min.)"
+    "directionsText": "Mandalay Bay (~5 min.)"
   },
   
 
@@ -87,7 +87,7 @@
     "address": "129 E Fremont St.",
     "phone": "702-385-7111",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3220.8595840875373!2d-115.14739842282826!3d36.16997140296941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c3a1c94f9a33%3A0x2010e5b6b996618b!2sGolden%20Nugget%20Las%20Vegas%20Hotel%20%26%20Casino!5e0!3m2!1sen!2sus!4v1765462125762!5m2!1sen!2sus",
-    "directionsText": "The Golden Nugget (<1 min.)"
+    "directionsText": "Carson Tower Entrance (<1 min.)"
   },
 
   "circa": {
@@ -95,7 +95,7 @@
     "address": "8 Fremont St.",
     "phone": "702-247-2258",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6441.56546778135!2d-115.14841332282836!3d36.171841302865666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c3fc5099576b%3A0x535ccd87b2b90774!2sCirca%20Resort%20%26%20Casino!5e0!3m2!1sen!2sus!4v1765462175061!5m2!1sen!2sus",
-    "directionsText": "The Golden Nugget (~2 mins.)"
+    "directionsText": "The Golden Nugget (~5 mins.)"
   },
 
   "fremont-hotel": {
@@ -103,7 +103,7 @@
     "address": "200 Fremont St.",
     "phone": "702-385-3232",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5439.337185005424!2d-115.14326469999997!3d36.170795399999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c3a03b613215%3A0x662bf1c026ddce62!2sFremont%20Hotel%20%26%20Casino!5e1!3m2!1sen!2sus!4v1797021163923!5m2!1sen!2sus",
-    "directionsText": "The Golden Nugget (~1 min.)"
+    "directionsText": "The Golden Nugget (~5 mins.)"
   },
 
   "the-plaza": {
@@ -123,7 +123,7 @@
     "address": "3600 Las Vegas Blvd.",
     "phone": "702-693-7111",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3223.2001667589698!2d-115.17909123816399!3d36.112980877378575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c430cb5147bd%3A0x82f2c7c5d9d10d84!2sBellagio%20Hotel%20%26%20Casino!5e0!3m2!1sen!2sus!4v1765462374341!5m2!1sen!2sus",
-    "directionsText": "Bellagio (<1 min.)"
+    "directionsText": "Tour Bus Area (<1 min.)"
   },
 
                            
@@ -144,7 +144,7 @@
     "address": "3730 Las Vegas Blvd.",
     "phone": "702-590-7111",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3223.43024637428!2d-115.17932752282974!3d36.10737450644518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c42e1d156485%3A0x2ef3882f44b3056f!2sARIA%20Resort%20%26%20Casino!5e0!3m2!1sen!2sus!4v1765462457027!5m2!1sen!2sus",
-    "directionsText": "ARIA (<1 min.)"
+    "directionsText": "Tour Bus Area (<1 min.)"
   },
 
   "park-mgm": {
@@ -172,7 +172,7 @@
     "address": "3850 Las Vegas Blvd.",
     "phone": "702-597-7777",
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3223.7820095485167!2d-115.17800612282988!3d36.09880160692071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c8c5cd84499bcd%3A0xaf47538c17e9e1e9!2sExcalibur%20Hotel%20%26%20Casino!5e0!3m2!1sen!2sus!4v1765462593603!5m2!1sen!2sus",
-    "directionsText": "Excalibur (<1 min.)"
+    "directionsText": "Tour Bus Area / Rotunda (<1 min.)"
   },
 
   "luxor": {

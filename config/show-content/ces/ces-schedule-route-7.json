@@ -2,35 +2,35 @@
   "days": [
     {
       "label": "Tuesday, 1/5",
-      "inboundSubtitle": "Hotels to Conv. Center",
+      "inboundSubtitle": "Hotel to Conv. Center",
       "inboundStart": "8:00 AM",
       "inboundEnd": "1:00 PM",
-      "outboundSubtitle": "Conv. Center to Hotels",
+      "outboundSubtitle": "Conv. Center to Hotel",
       "outboundStart": "1:00 PM",
       "outboundEnd": "6:00 PM",
       "intermission": null
     },
     {
       "label": "Wednesday, 1/6 - Friday, 1/8",
-      "inboundSubtitle": "Hotels to Conv. Center",
+      "inboundSubtitle": "Hotel to Conv. Center",
       "inboundStart": "7:30 AM",
       "inboundEnd": "10:30 AM",
       "middaySubtitle": "",
       "middayStart": "10:30 AM",
       "middayEnd": "4:00 PM",
-      "outboundSubtitle": "Conv. Center to Hotels",
+      "outboundSubtitle": "Conv. Center to Hotel",
       "outboundStart": "4:00 PM",
       "outboundEnd": "6:30 PM"
     },
     {
       "label": "Saturday, 1/9",
-      "inboundSubtitle": "Hotels to Conv. Center",
+      "inboundSubtitle": "Hotel to Conv. Center",
       "inboundStart": "7:30 AM",
       "inboundEnd": "10:30 AM",
       "middaySubtitle": "",
       "middayStart": "10:30 AM",
       "middayEnd": "2:00 PM",
-      "outboundSubtitle": "Conv. Center to Hotels",
+      "outboundSubtitle": "Conv. Center to Hotel",
       "outboundStart": "2:00 PM",
       "outboundEnd": "4:30 PM",
       "intermission": "SERVICE INTERMISSION"
