@@ -17,7 +17,7 @@
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=1",
             "flyer": {
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf`"
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b2aa6430e65f7755a207da0/1797957187540/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/56f8beb9-4042-4bea-a1f1-fb79fa16d42d/nrf27-rte1.png?content-type=image%2Fpng",
@@ -28,7 +28,7 @@
                     "stopName": "Crowne Plaza HY36",
                     "boardingArea": "Front Entrance on 36th St.",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/208c29eeaebb4858bcb5f73fe009292a?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
                         "apple": "https://maps.apple.com/?daddr=320%20W%2036th%20St.%2C%20New%20York%2C%20NY%2010018",
                         "google": "https://www.google.com/maps/dir/Current+Location/320%20W%2036th%20St.%2C%20New%20York%2C%20NY%2010018"
@@ -41,7 +41,7 @@
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=2",
             "flyer": {
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b2aa6430e65f7755a207da0/1797957187540/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/06986c9d-8aa3-4aad-97c9-16c2f0828da8/nrf27-rte2.png?content-type=image%2Fpng",
@@ -65,7 +65,7 @@
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=3",
             "flyer": {
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b2aa6430e65f7755a207da0/1797957187540/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/9f17653a-d615-4ed0-8b14-5f7c988c2716/nrf27-rte3.png?content-type=image%2Fpng",
@@ -76,7 +76,7 @@
                     "stopName": "Hilton Midtown",
                     "boardingArea": "53rd St. Entrance",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/c5bd0d30acac4e03b40639cda04103b3?utm_campaign=embed&utm_source=other&heading=50.1&pitch=-0.74&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
                         "apple": "https://maps.apple.com/?daddr=1335%20Ave.%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010019",
                         "google": "https://www.google.com/maps/dir/Current+Location/1335%20Ave.%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010019"
@@ -86,7 +86,7 @@
                     "stopName": "7th Ave. & 52nd St.",
                     "boardingArea": "NW Corner of Intersection",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/515da5b98ed64121b200c0fc3ca00f3a?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
                         "apple": "https://maps.apple.com/?daddr=7%20Ave%2FW%2052%20St%2C%20New%20York%2C%20NY%2010019",
                         "google": "https://www.google.com/maps/dir/Current+Location/7%20Ave%2FW%2052%20St%2C%20New%20York%2C%20NY%2010019"
@@ -99,7 +99,7 @@
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=4",
             "flyer": {
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/26b8e344-9b8d-4aa0-893b-8e7e3f363be8/NRF+Flyer.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b2aa6430e65f7755a207da0/1797957187540/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/586f8bb4-02c8-4415-bda3-771edcf1014e/nrf27-rte4.png?content-type=image%2Fpng",
@@ -110,7 +110,7 @@
                     "stopName": "New York Marriott Marquis",
                     "boardingArea": "45th St. Entrance",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/13fed1a667ac46568aaa952217797023?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
                         "apple": "https://maps.apple.com/?daddr=1535%20Broadway%2C%20New%20York%2C%20NY%2010036",
                         "google": "https://www.google.com/maps/dir/Current+Location/1535%20Broadway%2C%20New%20York%2C%20NY%2010036"
@@ -123,7 +123,7 @@
             "wait-time": "https://script.google.com/macros/s/AKfycbycsEhmM2jj6I6QhQq1HxOBVriAyigwRy5NOJG9mN5gf6JlrqgHJGHKbSJvjFftCJPP/exec?route=5",
             "flyer": {
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/31a3cff5-af9c-4751-8d98-d3137c0c0231/nrf27-rte5.png?content-type=image%2Fpng",
-                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b21a4cebd55af77fd4cfd81/1797366990458/NRF27Flyer_web.pdf"
+                "pdf": "https://static1.squarespace.com/static/602b1e3b9f10401f2e609ddb/t/6b2aa6430e65f7755a207da0/1797957187540/NRF27Flyer_web.pdf"
             },
             "sign" : { 
                 "preview": "https://images.squarespace-cdn.com/content/602b1e3b9f10401f2e609ddb/31a3cff5-af9c-4751-8d98-d3137c0c0231/nrf27-rte5.png?content-type=image%2Fpng",
@@ -134,7 +134,7 @@
                     "stopName": "Four Points Midtown Times Square",
                     "boardingArea": "Front Entrance",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/7d6f7a5004ea47fba0737a30d033ba38?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
                         "apple": "https://maps.apple.com/?daddr=326%20W%2040th%20St.%2C%20New%20York%2C%20NY%2010018",
                         "google": "https://www.google.com/maps/dir/Current+Location/326%20W%2040th%20St.%2C%20New%20York%2C%20NY%2010018"
@@ -144,7 +144,7 @@
                     "stopName": "The Westin NY at Times Square",
                     "boardingArea": "Curbside on 8th Ave.",
                     "scheduleJson": "",
-                    "panorama": "https://momento360.com/e/u/9627c046c27a4340a0d715a3eddd20df?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=large&display-plan=true", 
+                    "panorama": "www.rhodeplanning.com/panorama-unavailable", 
                     "directions" : {
                         "apple": "https://maps.apple.com/?daddr=270%20W%2043rd%20St.%2C%20New%20York%2C%20NY%2010036",
                         "google": "https://www.google.com/maps/dir/Current+Location/270%20W%2043rd%20St.%2C%20New%20York%2C%20NY%2010036"
